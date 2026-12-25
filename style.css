@@ -219,4 +219,17 @@ font-size:2rem;
 height:auto;
 padding:100px 20px;
 }
+  /* Yohana Adult Family Home - Bedroom Photo */
+
+.facility-photo {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.facility-image {
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    border-radius: 12px;
+}
 }
