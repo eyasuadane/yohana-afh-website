@@ -230,11 +230,17 @@ padding:100px 20px;
 
 .facility-image {
     width: 100%;
-    max-width: 450px;
-    max-height: 350px;
-    object-fit: contain;
+    max-width: 900px;
+    height: 400px;
+    object-fit: cover;
+    object-position: center;
     border-radius: 12px;
     display: block;
     margin: 0 auto;
 }
+
+@media (max-width: 768px) {
+    .facility-image {
+        height: 250px;
+    }
 }
